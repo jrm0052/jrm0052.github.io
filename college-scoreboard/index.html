@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Out of Town Scoreboard has moved</title>
+<meta name="robots" content="noindex">
+<script>
+  // ===== Change this one line to the Athletics GitHub organization name =====
+  var ORG = 'Auburn-Athletics';
+  // ==========================================================================
+  // Sends old jrm0052.github.io/college-scoreboard links to the new address,
+  // keeping the board code and output number (?qjpcj2/1, or older #qjpcj2/1 links).
+  var NEW_SITE = 'https://' + ORG.toLowerCase() + '.github.io/college-scoreboard/';
+  location.replace(NEW_SITE + location.search + location.hash);
+</script>
+<style>
+  html, body { margin: 0; height: 100%; background: #0C2340; color: #fff; font: 16px system-ui, sans-serif; }
+  body { display: flex; align-items: center; justify-content: center; text-align: center; }
+  a { color: #E87722; }
+</style>
+</head>
+<body>
+  <p>Out of Town Scoreboard has moved.<br><a id="go" href="#">Open the new address</a></p>
+  <script>
+    document.getElementById('go').href = NEW_SITE + location.search + location.hash;
+  </script>
+</body>
+</html>
